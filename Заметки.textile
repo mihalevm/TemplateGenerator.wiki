@@ -5,3 +5,5 @@
 - move_uploaded_file($img["tmp_name"], Yii::getAlias('@webroot').'\\assets\\img\\'.$new_src);
 + move_uploaded_file($img["tmp_name"], Yii::getAlias('@webroot').'/assets/img/'.$new_src);
 * При наличии Firewall проверить доступность к сайту https://egrul.nalog.ru/ с сервера
+* Создать в БД структуру данных из файла /TemplateGenerator/blob/master/basic/db_structure.sql
+* Исправить доступ к БД, отредактировав файл /TemplateGenerator/blob/master/basic/config/db.php
