@@ -1,0 +1,7 @@
+При развертывании комплекса:
+* Выполнить установку пакетов используя команду composer install
+* При установки на linux платформу поправить в файле
+/TemplateGenerator/blob/master/basic/models/TemplatesForm.php:138
+- move_uploaded_file($img["tmp_name"], Yii::getAlias('@webroot').'\\assets\\img\\'.$new_src);
++ move_uploaded_file($img["tmp_name"], Yii::getAlias('@webroot').'/assets/img/'.$new_src);
+* При наличии Firewall проверить доступность к сайту https://egrul.nalog.ru/ с сервера
